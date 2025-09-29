@@ -1,0 +1,118 @@
+/* --- GLOBAL STYLES & RESETS --- */
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 2rem;
+    background-color: #000000;
+    font-family: 'Space Mono', monospace, system-ui; /* A common font for this type of app */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- MAIN CALCULATOR STYLES --- */
+.calculator {
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 0 16px 8px rgba(127, 248, 222, 0.8);
+}
+
+h1 {
+    color: #75cfcf;
+    text-align: center;
+    margin-bottom: 2rem;
+    letter-spacing: 0.5rem; /* Spreads out the letters */
+}
+
+/* --- INPUT & BUTTON STYLES --- */
+.input-group {
+    margin-bottom: 2rem;
+}
+
+label {
+    display: block;
+    color: #5e7a7d;
+    margin-bottom: 0.5rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    font-size: 1.5rem;
+    text-align: right;
+    border: 2px solid transparent;
+    background-color: #f3f9fa;
+    border-radius: 5px;
+    color: #00474b;
+    font-family: inherit;
+}
+
+input:focus {
+    outline: none;
+    border-color: #26c2ad;
+}
+
+.tip-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates 3 flexible columns */
+    gap: 1rem;
+}
+
+.tip-button {
+    background-color: #00474b;
+    color: white;
+    border: none;
+    padding: 0.75rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.tip-button:hover, .tip-button.active {
+    background-color: #26c2ad;
+    color: #00474b;
+}
+
+
+/* --- RESULTS SECTION --- */
+.results {
+    background-color: #00474b;
+    color: white;
+    border-radius: 10px;
+    outline: #75cfcf solid 2px;
+    padding: 2rem;
+}
+
+.result-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.result-display:last-child {
+    margin-bottom: 0;
+}
+
+.result-label span {
+    color: #7f9d9f;
+    font-size: 0.9rem;
+}
+
+.amount {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #26c2ad;
+    cursor: pointer;
+}
+
